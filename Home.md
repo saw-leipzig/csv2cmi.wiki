@@ -25,8 +25,11 @@ If a date is put within brackets it sets `@cert` to 'medium', for `persName`, `o
 
 *Check, that your table is using UTF8-encoding!*
 
-### Limitations:
+Metadata for the resulting file can be given in the configuaration file `csv2cmi.ini`.
+
+### Known limitations:
 * only a single date can be set
+* a config file must be present  
 
 ## License
 
