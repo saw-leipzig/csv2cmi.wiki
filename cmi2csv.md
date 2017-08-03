@@ -6,4 +6,4 @@
 Just take your favorite XSLT Processor and a `correspDesc.xml` of your choice. 
 
 ## Customize
-You may define the used csv separator in the head of the stylesheet. 
+By default a comma is used for field separation. You may define the used csv separator in the _sep_ parameter with your XSLT Processor. 
