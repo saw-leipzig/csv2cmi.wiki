@@ -20,8 +20,8 @@ You may provide places as additional information:
 * where a letter has been received: "addresseePlace" (with the appropriate "addresseePlaceID" as proper [GeoNames URL](http://www.geonames.org/))
 
 If your letters are printed across different editions, add an "edition" column and put in there the bibliographic records. Numbering of letters should be stated in a additional column named "key". Alternatively you may enter in this column a link to the edited letter on the web.
-It uses authority control information to differentiate between persons and organisations and tags them with the appropriate element. If no ID is provided `persName` is used as default. 
-If a date is put within brackets it sets `@cert` to 'medium', for `persName`, `orgName`, and `placeName` alike `@evidence` is set.
+If a date is put within brackets it sets `@cert` to `"medium"`, for `<persName>`, `<orgName>`, and `<placeName>`  alike `@evidence` is set.  
+By default only edited letters (i.e. letters with a given edition) are transferred to CMI output. If you want to convert your complete catalogue, use the `-a` option.
 
 *Check, that your table is using UTF8-encoding!*
 
