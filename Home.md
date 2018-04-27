@@ -3,9 +3,7 @@
 ## About
 
 CSV2CMI is a little program to transform a table of letters (given as .csv) into the [CMI format](https://github.com/TEI-Correspondence-SIG/CMIF).
-The CMI format is the underlying data format for the web service ‘[correspSearch](http://correspsearch.bbaw.de/)’ which facilitates searching across diverse distributed letter repositories.
-
-It's intended for printed (print only) editions and catalogues of letters.
+The CMI format is the underlying data format for the web service *[correspSearch](https://correspsearch.net)* which facilitates searching across diverse distributed letter repositories.
 
 ## Usage
 
@@ -31,6 +29,8 @@ Metadata for the resulting file can be given in the configuaration file `csv2cmi
 * only a single date can be set
 * a config file must be present  
 
-## License
+## System requirements
+CSV2CMI should run out of the box an every system. If it doesn't, make sure Python3 is installed.
 
+## License
 This program is available under [The MIT License (MIT)](https://opensource.org/licenses/MIT)
