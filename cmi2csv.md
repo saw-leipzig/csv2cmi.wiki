@@ -1,6 +1,6 @@
 # CMI2CSV
 
-**cmi2csv** is a simple XSLT stylesheet for transforming a *Correspondence Metadata Interchange* (CMI) file into a table in CSV format. 
+**cmi2csv** is a XSLT stylesheet for transforming a *Correspondence Metadata Interchange* (CMI) file into a table in CSV format. 
 
 ## Usage
 Just take your favorite XSLT Processor and a `correspDesc.xml` of your choice. 
