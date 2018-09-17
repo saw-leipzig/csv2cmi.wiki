@@ -22,8 +22,10 @@ Furthermore you can specify
 * a `note` about the letter: "note"
 
 If your letters are printed across different editions, add an "edition" column and put in there the bibliographic records. Numbering of letters should be stated in a additional column named "key". Alternatively you may enter in this column a link to the edited letter on the web.
-If a date is put within brackets it sets `@cert` to `"medium"`, for `<persName>`, `<orgName>`, and `<placeName>`  alike `@evidence` is set.  
+If a date is put within brackets it sets `@cert` to `"medium"`, for `<persName>`, `<orgName>`, and `<placeName>`  alike `@evidence` is set. CSV2CMI also supports [Extended Date/Time Format](https://www.loc.gov/standards/datetime/pre-submission.html) *Level 0 Features*, i.e. in addition to dates you may specify an interval like *1884-08-11/1886*. 
+Some *Level 1 Features* and *Level 2 Features* are supported, too: _Uncertain/Approximate_, _Partial Uncertain/Approximate_, and _Extended Interval_, e.g. dates like *1904-05~-12* or *1762-(02)?-28* may be entered. Interval dates are converted to their respective `@from` and `@to` attributes. 
 
+## Misc
 *Check, that your table is using UTF8-encoding!*
 
 Metadata for the resulting file can be given in the configuaration file `csv2cmi.ini`.
