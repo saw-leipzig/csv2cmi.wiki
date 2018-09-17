@@ -25,12 +25,8 @@ By default only edited letters (i.e. letters with a given edition) are transferr
 
 Metadata for the resulting file can be given in the configuaration file `csv2cmi.ini`.
 
-### Known limitations:
-* only a single date can be set
-* a config file must be present  
-
 ## System requirements
 CSV2CMI should run out of the box an every system. If it doesn't, make sure Python3 is installed.
 
 ## License
-This program is available under [The MIT License (MIT)](https://opensource.org/licenses/MIT)
+This program is available under [The MIT License (MIT)](https://opensource.org/licenses/MIT).
