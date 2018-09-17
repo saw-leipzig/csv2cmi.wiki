@@ -17,13 +17,22 @@ You may provide places as additional information:
 * where a letter has been sent: "senderPlace" (with the appropriate "senderPlaceID" as proper [GeoNames URL](http://www.geonames.org/))
 * where a letter has been received: "addresseePlace" (with the appropriate "addresseePlaceID" as proper [GeoNames URL](http://www.geonames.org/))
 
+Furthermore you can specify 
+* the date, when the letter has been received: "addresseeDate"
+* a `note` about the letter: "note"
+
 If your letters are printed across different editions, add an "edition" column and put in there the bibliographic records. Numbering of letters should be stated in a additional column named "key". Alternatively you may enter in this column a link to the edited letter on the web.
 If a date is put within brackets it sets `@cert` to `"medium"`, for `<persName>`, `<orgName>`, and `<placeName>`  alike `@evidence` is set.  
-By default only edited letters (i.e. letters with a given edition) are transferred to CMI output. If you want to convert your complete catalogue, use the `-a` option.
 
 *Check, that your table is using UTF8-encoding!*
 
 Metadata for the resulting file can be given in the configuaration file `csv2cmi.ini`.
+
+## Options
+By default only edited letters (i.e. letters with a given edition) are transferred to CMI output. If you want to convert your complete catalogue, use the `-a` option.  
+If the given notes shall be transferred to CMI output this can be achieved with the `-n` option.  
+`--line-numbers` will add a `@n` to `<correspDesc>` containing the corresponding line number in the table. This is especially useful to keep track while editing the TEI file manually.  
+The `--verbose` mode (option `-v`) gives more information during the conversion.  
 
 ## System requirements
 CSV2CMI should run out of the box an every system. If it doesn't, make sure Python3 is installed.
