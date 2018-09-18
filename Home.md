@@ -28,7 +28,7 @@ Some *Level 1 Features* and *Level 2 Features* are supported, too: _Uncertain/Ap
 ## Misc
 *Check, that your table is using UTF8-encoding!*
 
-Metadata for the resulting file can be given in the configuaration file `csv2cmi.ini`.
+The resulting file is a minified XML file; Metadata can be given in the configuaration file `csv2cmi.ini`.
 
 ## Options
 By default only edited letters (i.e. letters with a given edition) are transferred to CMI output. If you want to convert your complete catalogue, use the `-a` option.  
