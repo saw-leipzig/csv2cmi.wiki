@@ -20,6 +20,7 @@ You may provide places as additional information:
 Furthermore you can specify 
 * the date, when the letter has been received: "addresseeDate"
 * a `note` about the letter: "note"
+* literary dates like *by the end of the last winter*: "senderDateText" or "addresseeDateText"
 
 If your letters are printed across different editions, add an "edition" column and put in there the bibliographic records. Numbering of letters should be stated in a additional column named "key". Alternatively you may enter in this column a link to the edited letter on the web.
 If a date is put within brackets it sets `@cert` to `"medium"`, for `<persName>`, `<orgName>`, and `<placeName>`  alike `@evidence` is set. CSV2CMI also supports [Extended Date/Time Format](https://www.loc.gov/standards/datetime/edtf.html) *Level 0 Features*, i.e. in addition to specific dates you may specify an interval like *1884-08-11/1886*. 
