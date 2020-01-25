@@ -38,6 +38,7 @@ For sender and addressee IDs from following authority files are currently suppor
 ## Misc
 The resulting file is a minified XML file; Metadata can be given in the configuaration file `csv2cmi.ini`.
 
+:warning: Windows Users: Excel-CSV will not work by default, use commas as separators.  
 :warning: Check, that your table is using UTF8-encoding!
 
 ## Options
