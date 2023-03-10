@@ -47,6 +47,10 @@ If the given notes shall be transferred to CMI output this can be achieved with 
 `--line-numbers` will add a `@n` to `<correspDesc>` containing the corresponding line number in the table. This is especially useful to keep track while editing the TEI file manually.  
 The `--verbose` mode (option `-v`) gives more information during the conversion.  
 
+## Configuration 
+An INI file (`csv2cmi.ini`) stores project-specific metadata such as the name and email address of the editor. 
+It uses the specification [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322.html) for the declaration of the editor.
+
 ## System requirements
 CSV2CMI should run out of the box an every system. If it doesn't, make sure Python3 is installed.
 
