@@ -72,4 +72,4 @@ CSV2CMI should run out of the box on every system. If it doesn't, make sure Pyth
 
 ## License
 
-This program is available under [The MIT License (MIT)](https://opensource.org/licenses/MIT).
+This software is available under [The MIT License (MIT)](https://opensource.org/licenses/MIT).
