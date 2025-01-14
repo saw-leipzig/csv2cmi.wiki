@@ -39,7 +39,7 @@ For sender and addressee IDs from following authority files are currently suppor
 * [Virtual International Authority File](https://www.viaf.org/)
 
 > [!IMPORTANT]
-> Use the full URL to the dataset! So instead of just `303480271` use `http://viaf.org/viaf/303480271`.
+> Use the full URL to the dataset! So instead of just `303480271` use `https://viaf.org/viaf/303480271`. If just an ID is entered, CSV2CMI defaults to use (and check against) the GND. 
 
 > [!TIP]
 > It is recommended not to use VIAF IDs, as they are not stable.
