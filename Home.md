@@ -38,14 +38,21 @@ For sender and addressee IDs from following authority files are currently suppor
 * [U.S. Library of Congress](https://authorities.loc.gov/)
 * [Virtual International Authority File](https://www.viaf.org/)
 
-:warning: Use the full URL to the dataset! So instead of just `303480271` use `http://viaf.org/viaf/303480271`.
+> [!IMPORTANT]
+> Use the full URL to the dataset! So instead of just `303480271` use `http://viaf.org/viaf/303480271`.
+
+> [!TIP]
+> It is recommended not to use VIAF IDs, as they are not stable.
 
 ## Misc
 
 The resulting file is a minified XML file; Metadata can be given in the configuaration file `csv2cmi.ini`.
 
-:warning: Windows Users: Excel-CSV will not work by default, use commas as separators.  
-:warning: Check, that your table is using UTF8-encoding!
+> [!NOTE]
+> Windows Users: Excel-CSV will not work by default, use commas as separators.  
+
+> [!CAUTION]
+> Check, that your table is using UTF8-encoding!
 
 ## Options
 
@@ -61,7 +68,7 @@ It uses the specification [RFC 5322](https://datatracker.ietf.org/doc/html/rfc53
 
 ## System requirements
 
-CSV2CMI should run out of the box an every system. If it doesn't, make sure Python3 is installed.
+CSV2CMI should run out of the box on every system. If it doesn't, make sure Python3 is installed.
 
 ## License
 
